@@ -1,0 +1,151 @@
+{
+    "battery_health": {
+        "method": "standardized_coefficients",
+        "features": [
+            {
+                "Feature": "Total_Charging_Cycles",
+                "Standardized Effect": -2.946000291963853,
+                "Absolute Influence": 2.946000291963853
+            },
+            {
+                "Feature": "Fast_Charge_Ratio",
+                "Standardized Effect": -2.3586115302316855,
+                "Absolute Influence": 2.3586115302316855
+            },
+            {
+                "Feature": "Vehicle_Age_Months",
+                "Standardized Effect": -1.762501808905812,
+                "Absolute Influence": 1.762501808905812
+            },
+            {
+                "Feature": "Internal_Resistance_Ohm",
+                "Standardized Effect": -1.704541536655618,
+                "Absolute Influence": 1.704541536655618
+            },
+            {
+                "Feature": "Avg_Discharge_Rate_C",
+                "Standardized Effect": -1.6695057925373884,
+                "Absolute Influence": 1.6695057925373884
+            },
+            {
+                "Feature": "Avg_Temperature_C",
+                "Standardized Effect": -1.0326040696230103,
+                "Absolute Influence": 1.0326040696230103
+            },
+            {
+                "Feature": "driving_stress",
+                "Standardized Effect": -0.6501484478601769,
+                "Absolute Influence": 0.6501484478601769
+            }
+        ]
+    },
+    "charging_abuse": {
+        "method": "random_forest_feature_importance",
+        "features": [
+            {
+                "Feature": "Fast_Charge_Ratio",
+                "Importance": 0.7200628608888909
+            },
+            {
+                "Feature": "Avg_Discharge_Rate_C",
+                "Importance": 0.2598457064047564
+            },
+            {
+                "Feature": "Avg_Temperature_C",
+                "Importance": 0.01897994630485493
+            },
+            {
+                "Feature": "Internal_Resistance_Ohm",
+                "Importance": 0.0005802224364325925
+            },
+            {
+                "Feature": "Vehicle_Age_Months",
+                "Importance": 0.0005312639650652129
+            }
+        ]
+    },
+    "battery_stress_score": {
+        "method": "standardized_linear_coefficients",
+        "features": [
+            {
+                "Feature": "Battery Current [A]_max",
+                "Coefficient": 5.892494403787649,
+                "Absolute Influence": 5.892494403787649
+            },
+            {
+                "Feature": "current_abs_mean",
+                "Coefficient": 4.719498285071951,
+                "Absolute Influence": 4.719498285071951
+            },
+            {
+                "Feature": "ac_on_fraction",
+                "Coefficient": 4.138153625089821,
+                "Absolute Influence": 4.138153625089821
+            },
+            {
+                "Feature": "Battery Voltage [V]_min",
+                "Coefficient": -4.111871672933134,
+                "Absolute Influence": 4.111871672933134
+            },
+            {
+                "Feature": "soc_drop",
+                "Coefficient": 2.4077667402600014,
+                "Absolute Influence": 2.4077667402600014
+            }
+        ]
+    },
+    "driving_abuse": {
+        "method": "gradient_boosting_feature_importance",
+        "features": [
+            {
+                "Feature": "Motor Torque [Nm]",
+                "Importance": 0.8849692664942165
+            },
+            {
+                "Feature": "Longitudinal Acceleration [m/s^2]",
+                "Importance": 0.04671473050662083
+            },
+            {
+                "Feature": "Velocity [km/h]",
+                "Importance": 0.025466602460832568
+            },
+            {
+                "Feature": "Throttle [%]",
+                "Importance": 0.024760603774876516
+            },
+            {
+                "Feature": "Battery Current [A]",
+                "Importance": 0.016721511400057974
+            },
+            {
+                "Feature": "Battery Voltage [V]",
+                "Importance": 0.0013672853633957386
+            }
+        ]
+    },
+    "battery_stress_classification": {
+        "method": "mean_absolute_multiclass_coefficients",
+        "features": [
+            {
+                "Feature": "Battery Current [A]_max",
+                "Mean Absolute Coefficient": 1.7499699258665489
+            },
+            {
+                "Feature": "Battery Voltage [V]_min",
+                "Mean Absolute Coefficient": 1.3901512273999144
+            },
+            {
+                "Feature": "ac_on_fraction",
+                "Mean Absolute Coefficient": 1.269714039325807
+            },
+            {
+                "Feature": "current_abs_mean",
+                "Mean Absolute Coefficient": 1.156817825507207
+            },
+            {
+                "Feature": "soc_drop",
+                "Mean Absolute Coefficient": 0.835664928880021
+            }
+        ]
+    }
+}

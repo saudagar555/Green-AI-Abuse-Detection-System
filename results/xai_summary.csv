@@ -1,0 +1,6 @@
+ML Component,Model,Primary Influential Feature,Explainability Method
+Battery Health,Linear Regression,Total_Charging_Cycles,Standardized Coefficients
+Charging Abuse,Random Forest Regressor,Fast_Charge_Ratio,Tree Feature Importance
+Battery Stress Score,Linear Regression,Battery Current [A]_max,Standardized Model Coefficients
+Driving Abuse,Gradient Boosting Classifier,Motor Torque [Nm],Tree Feature Importance
+Battery Stress Classification,Logistic Regression,Battery Current [A]_max,Mean Absolute Multiclass Coefficients

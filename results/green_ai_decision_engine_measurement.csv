@@ -1,0 +1,2 @@
+trip_file,windows_processed,inference_time_seconds,cpu_usage_percent,memory_before_mb,memory_after_mb,memory_delta_mb,estimated_power_watts,estimated_energy_wh,energy_per_prediction_wh,estimated_carbon_g,carbon_per_prediction_g,carbon_intensity_g_per_kwh,green_ai_score
+data\Measurement Data\TripA01 (1).csv,6,0.05521170000065467,113.1,183.72265625,184.1953125,0.47265625,73.515,0.001127468923763369,0.00018791148729389482,0.0004983412643034091,8.305687738390152e-05,442.0,87.84

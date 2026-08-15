@@ -1,0 +1,22 @@
+{
+    "optimization_target": "Charging Abuse Model",
+    "original_model": {
+        "algorithm": "RandomForestRegressor",
+        "r2": 0.9982,
+        "mae": 0.0049,
+        "rmse": 0.0071,
+        "size_mb": 138.85962009429932
+    },
+    "optimized_model": {
+        "algorithm": "LinearRegression",
+        "r2": 1.0,
+        "mae": 7.147754610414836e-16,
+        "rmse": 8.508882415103704e-16,
+        "size_kb": 1.0302734375
+    },
+    "optimization": {
+        "storage_reduction_percent": 99.99927543629809,
+        "compression_ratio": 138014.09004739337,
+        "reason": "The engineered charging-abuse target is a deterministic linear combination of charging and operating features. A linear model therefore reproduced the target without the computational overhead of the original ensemble."
+    }
+}

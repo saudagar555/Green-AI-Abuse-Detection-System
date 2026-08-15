@@ -1,0 +1,39 @@
+{
+    "battery_health": {
+        "model_type": "Regression",
+        "r2": 0.9976,
+        "mae": 0.2543,
+        "rmse": 0.3384,
+        "evaluation_samples": 2000
+    },
+    "charging_abuse": {
+        "model_type": "Regression",
+        "r2": 0.9982,
+        "mae": 0.0049,
+        "rmse": 0.0071,
+        "evaluation_samples": 2000
+    },
+    "battery_stress": {
+        "model_type": "Regression",
+        "r2": 1.0,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "evaluation_samples": 55
+    },
+    "driving_abuse": {
+        "model_type": "Classification",
+        "accuracy": 0.999808,
+        "precision": 0.999809,
+        "recall": 0.999808,
+        "f1": 0.999808,
+        "evaluation_samples": 26018
+    },
+    "battery_stress_classification": {
+        "model_type": "Classification",
+        "accuracy": 0.945455,
+        "precision": 0.946299,
+        "recall": 0.945455,
+        "f1": 0.945412,
+        "evaluation_samples": 55
+    }
+}

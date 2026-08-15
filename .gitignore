@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Local Streamlit files
+.streamlit/secrets.toml
+
+# Project-generated history
+prediction_history.csv
+
+# Notebook checkpoint files
+notebooks/.ipynb_checkpoints/
+
+# Unnecessary original/backup model
+models/abuse_model_original_rf.pkl
+
+# Unused datasets / local analysis files
+data/ev_charging_patterns.csv
+data/TripA01.csv
+data/TripA01_HARSH_EVENTS.csv
+
+# Duplicate model artifacts inside notebooks
+notebooks/*.pkl
+
+# Local Gradio files
+.gradio/
